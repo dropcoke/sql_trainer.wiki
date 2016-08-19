@@ -1,0 +1,19 @@
+Welcome to the sql_trainer wiki!
+
+Create tables
+
+* * customers
+id
+customer_name
+category
+customer_category
+departments
+branches
+members
+skills
+member_skills
+items
+orders
+member_logs
+
+
