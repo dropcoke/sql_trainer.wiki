@@ -2,16 +2,16 @@ Welcome to the sql_trainer wiki!
 
 ** Entities
 
-customer
-customer_category
-department
-branche
-member
-member_category
-skills
-member_skills
-items
-orders
-member_logs
+1. customer
+1. customer_category
+1. department
+1. branche
+1. member
+1. member_category
+1. skills
+1. member_skills
+1. items
+1. orders
+1. member_logs
 
 
