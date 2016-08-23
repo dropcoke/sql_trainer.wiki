@@ -1,15 +1,13 @@
 Welcome to the sql_trainer wiki!
 
-Create tables
+** Entities
 
-* * customers
-id
-customer_name
-category
+customer
 customer_category
-departments
-branches
-members
+department
+branche
+member
+member_category
 skills
 member_skills
 items
